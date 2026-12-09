@@ -13,7 +13,7 @@
 
 #include <zephyr/logging/log.h>
 
-LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
+LOG_MODULE_DECLARE(dot_display, CONFIG_ZMK_LOG_LEVEL);
 
 #include <zmk/ble.h>
 

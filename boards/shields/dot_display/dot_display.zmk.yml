@@ -4,7 +4,7 @@ id: dot_display
 name: dot_display
 type: shield
 url: https://github.com/cmoscofian/zmk-dongle-dot-display
-requires: 
+requires:
     - i2c_oled
 
 # vim: ft=yaml et sw=4 sts=4 ts=4
